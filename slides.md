@@ -292,12 +292,12 @@ layout: section
 
 <div class="mt-6 grid grid-cols-[1fr_auto] items-center gap-8">
 <ul class="sub !m-0 flex flex-col gap-1">
+<li class="!text-lg">高齢者を含む、幅広い利用者に使いやすくしたい</li>
 <li class="!text-lg">サイトの利用者として、特定の障害がある人を想定している</li>
 <li class="!text-lg">利用者からの問い合わせを解消したい</li>
 <li class="!text-lg">法令や社内方針への対応を進めたい</li>
 <li class="!text-lg">取引先や発注元の要件を満たしたい</li>
 <li class="!text-lg">自社の取り組みや姿勢を示したい</li>
-<li class="!text-lg">高齢者を含む、幅広い利用者に使いやすくしたい</li>
 </ul>
 <HearingScene class="w-[10rem] mr-4" />
 </div>
@@ -307,12 +307,12 @@ layout: section
 
 一口にアクセシビリティといっても、アクセシビリティ対応によって何をしたいかは人によって変わりそう
 
+- 高齢者を含む、幅広い利用者に使いやすくしたい
 - サイトの利用者として、特定の障害がある人を想定している
 - 利用者からの問い合わせを解消したい
 - 法令や社内方針への対応を進めたい
 - 取引先や発注元の要件を満たしたい
 - 自社の取り組みや姿勢を示したい
-- 高齢者を含む、幅広い利用者に使いやすくしたい
 -->
 
 
@@ -322,9 +322,19 @@ layout: section
 
 <ol role="list" class="!list-none !p-0 !m-0 grid grid-cols-3 gap-6">
 <li v-click class="!m-0 !p-0 !text-base !leading-normal">
-<PurposeScene kind="inquiry" class="w-[6.5rem]" :accent="false" />
+<PurposeScene kind="users" class="w-[6.5rem]" :accent="false" />
 <div class="mt-3 grid grid-cols-[1.25rem_1fr] items-baseline">
 <span aria-hidden="true" class="sub text-[1.5rem] leading-none font-light tabular-nums">1</span>
+<h3 class="!m-0 !text-[1.125rem] !leading-snug">多様なユーザーが利用できる<br/>状態を目指している場合</h3>
+<ul role="list" class="col-start-2 !list-none !p-0 !m-0 !mt-2 flex flex-col gap-2">
+<li class="sub !m-0 !p-0 !text-base !leading-snug">高齢者を含む、幅広い利用者に使いやすくしたい</li>
+</ul>
+</div>
+</li>
+<li v-click class="!m-0 !p-0 !text-base !leading-normal">
+<PurposeScene kind="inquiry" class="w-[6.5rem]" :accent="false" />
+<div class="mt-3 grid grid-cols-[1.25rem_1fr] items-baseline">
+<span aria-hidden="true" class="sub text-[1.5rem] leading-none font-light tabular-nums">2</span>
 <h3 class="!m-0 !text-[1.125rem] !leading-snug">誰やどんな困り事へ<br/>対応するが、明確な場合</h3>
 <ul role="list" class="col-start-2 !list-none !p-0 !m-0 !mt-2 flex flex-col gap-2">
 <li class="sub !m-0 !p-0 !text-base !leading-snug">サイトの利用者として、特定の障害がある人を想定している</li>
@@ -335,7 +345,7 @@ layout: section
 <li v-click class="!m-0 !p-0 !text-base !leading-normal">
 <PurposeScene kind="requirements" class="w-[6.5rem]" :accent="false" />
 <div class="mt-3 grid grid-cols-[1.25rem_1fr] items-baseline">
-<span aria-hidden="true" class="sub text-[1.5rem] leading-none font-light tabular-nums">2</span>
+<span aria-hidden="true" class="sub text-[1.5rem] leading-none font-light tabular-nums">3</span>
 <h3 class="!m-0 !text-[1.125rem] !leading-snug">調達要件や社内方針へ<br/>対応するための場合</h3>
 <ul role="list" class="col-start-2 !list-none !p-0 !m-0 !mt-2 flex flex-col gap-2">
 <li class="sub !m-0 !p-0 !text-base !leading-snug">法令や社内方針への対応を進めたい</li>
@@ -344,32 +354,53 @@ layout: section
 </ul>
 </div>
 </li>
-<li v-click class="!m-0 !p-0 !text-base !leading-normal">
-<PurposeScene kind="users" class="w-[6.5rem]" :accent="false" />
-<div class="mt-3 grid grid-cols-[1.25rem_1fr] items-baseline">
-<span aria-hidden="true" class="sub text-[1.5rem] leading-none font-light tabular-nums">3</span>
-<h3 class="!m-0 !text-[1.125rem] !leading-snug">多様なユーザーが利用できる<br/>状態を目指している場合</h3>
-<ul role="list" class="col-start-2 !list-none !p-0 !m-0 !mt-2 flex flex-col gap-2">
-<li class="sub !m-0 !p-0 !text-base !leading-snug">高齢者を含む、幅広い利用者に使いやすくしたい</li>
-</ul>
-</div>
-</li>
 </ol>
 
 <!--
 6つの目的を、3つの場合に分けて見ていく。
 
-### 1. 誰やどんな困り毎へ対応するが、明確な場合
-### 2. 調達要件や社内方針へ対応するための場合
-### 3. 多様なユーザーが利用できる状態を目指している場合
+### 1. 多様なユーザーが利用できる状態を目指している場合
+### 2. 誰やどんな困り毎へ対応するが、明確な場合
+### 3. 調達要件や社内方針へ対応するための場合
 -->
 
 
 ---
-case: "1 誰のどんな困り事か明確"
+case: "1 多様なユーザー"
 ---
 
-<h2 class="!text-[2rem]">1. 誰やどんな困り事へ対応するが、明確な場合</h2>
+<h2 class="!text-[2rem]">1. 多様なユーザーが利用できる状態を目指している場合</h2>
+
+<div class="grid grid-cols-[1fr_auto] items-start gap-8">
+<div>
+<div class="sub text-lg font-bold">クライアントの目的</div>
+<ul class="!mt-2 flex flex-col gap-1">
+<li class="!text-xl">高齢者を含む、幅広い利用者に使いやすくしたい</li>
+</ul>
+</div>
+<PurposeScene kind="users" class="w-[13rem] mr-4" />
+</div>
+
+<p class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>アクセシビリティ品質高くなるような実装をする</p>
+
+<p v-click class="sub !mt-4 !text-xl">この後の章で紹介します</p>
+
+<!--
+### 1. 多様なユーザーが利用できる状態を目指している場合
+
+- 高齢者を含む、幅広い利用者に使いやすくしたい
+
+→ アクセシビリティ品質高くなるような実装をしよう
+
+（クリック）この後の章で紹介します
+-->
+
+
+---
+case: "2 誰のどんな困り事か明確"
+---
+
+<h2 class="!text-[2rem]">2. 誰やどんな困り事へ対応するが、明確な場合</h2>
 
 <div class="grid grid-cols-[1fr_auto] items-start gap-8">
 <div>
@@ -382,34 +413,34 @@ case: "1 誰のどんな困り事か明確"
 <PurposeScene kind="inquiry" class="w-[13rem] mr-4" />
 </div>
 
-<p class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>その障害のある人のウェブの使い方を知り、<br/>支援技術でもサイトが使えるようにしよう</p>
+<p class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>ウェブを使う上で障害となるものの種類や、<br/>ウェブを操作する支援技術を知ろう</p>
 
 <!--
-### 1. 誰やどんな困り毎へ対応するが、明確な場合
+### 2. 誰やどんな困り毎へ対応するが、明確な場合
 
 - サイトの利用者として、特定の障害がある人を想定している
 - 利用者からの問い合わせを解消したい
 
-→ その障害のある人が、どうやってウェブを使っているかを知り、支援技術でもサイトが使えるようにしていきましょう
+→ ウェブを使う上で障害となるものの種類や、ウェブを操作する支援技術を知ろう
 -->
 
 
 ---
-case: "1 誰のどんな困り事か明確"
+case: "2 誰のどんな困り事か明確"
 class: flex flex-col justify-center
 ---
 
 <h2 class="sub !text-[1.25rem] !mb-0">大切なこと</h2>
 
-<p class="!mt-4 !text-[2.5rem] !leading-normal font-bold">問い合わせのあった事象を直すだけでなく、<br/><strong class="marker">そういった困り事を抱えるユーザーが</strong><br/><strong class="marker">他の機能も使えるようにする</strong>必要がある</p>
+<p class="!mt-4 !text-[2.25rem] !leading-normal font-bold">問い合わせのあった事象を直すだけでなく、<br/><strong class="marker">そういった困り事を抱えるユーザーが</strong><br/><strong class="marker">他の機能も使えるようにする</strong>必要があるということ</p>
 
 <!--
-大切なこととして、問い合わせされた事象を直すだけではなく、そういった特性をもつユーザーが使っていて、他の機能も使えるようにする必要がある
+大切なこととして、問い合わせされた事象を直すだけではなく、そういった特性をもつユーザーが使っていて、他の機能も使えるようにする必要があるということ
 -->
 
 
 ---
-case: "1 誰のどんな困り事か明確"
+case: "2 誰のどんな困り事か明確"
 ---
 
 <h2 class="!text-[2rem]">ウェブを見る際にどんな困り事があるか</h2>
@@ -456,7 +487,7 @@ case: "1 誰のどんな困り事か明確"
 
 
 ---
-case: "1 誰のどんな困り事か明確"
+case: "2 誰のどんな困り事か明確"
 ---
 
 <h2 class="!text-[2rem]">障害当事者がどうやってウェブを使っているか</h2>
@@ -485,10 +516,10 @@ case: "1 誰のどんな困り事か明確"
 
 
 ---
-case: "2 調達要件や社内方針"
+case: "3 調達要件や社内方針"
 ---
 
-<h2 class="!text-[2rem]">2. 調達要件や社内方針へ対応するための場合</h2>
+<h2 class="!text-[2rem]">3. 調達要件や社内方針へ対応するための場合</h2>
 
 <div class="grid grid-cols-[1fr_auto] items-start gap-8">
 <div>
@@ -502,28 +533,28 @@ case: "2 調達要件や社内方針"
 <PurposeScene kind="requirements" class="w-[13rem] mr-4" />
 </div>
 
-<p class="!mt-8 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>方針を詳しくヒアリングする</p>
+<p class="!mt-8 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>要件や方針を詳しくヒアリングする</p>
 <ul class="!mt-2 flex flex-col gap-1">
 <li class="!text-xl">アクセシビリティ試験をするのか？</li>
 <li class="!text-xl">独自の達成基準があるのか？</li>
 </ul>
 
 <!--
-### 2. 調達要件や社内方針へ対応するための場合
+### 3. 調達要件や社内方針へ対応するための場合
 
 - 法令や社内方針への対応を進めたい
 - 取引先や発注元の要件を満たしたい
 - 自社の取り組みや姿勢を示したい
 
-→ 方針を詳しくヒアリングしよう、アクセシビリティ試験をするのか？同時の達成基準があるのか
+→ 要件や方針を詳しくヒアリングしよう、アクセシビリティ試験をするのか？同時の達成基準があるのか
 -->
 
 
 ---
-case: "2 調達要件や社内方針"
+case: "3 調達要件や社内方針"
 ---
 
-<h2 class="!text-[2rem]">アクセシビリティ試験をする場合は</h2>
+<h2 class="!text-[2rem]">もし、アクセシビリティ試験をするとなった場合は</h2>
 
 <p class="!mt-12 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>達成方針や公開範囲をすり合わせる</p>
 
@@ -533,33 +564,6 @@ case: "2 調達要件や社内方針"
 → アクセシビリティ試験をする場合は、達成方針や公開範囲をすり合わせしよう
 
 試験をするだけでは完了ではなく、アクセシビリティ品質を高くすることが大事です
--->
-
-
----
-case: "3 多様なユーザー"
----
-
-<h2 class="!text-[2rem]">3. 多様なユーザーが利用できる状態を目指している場合</h2>
-
-<div class="grid grid-cols-[1fr_auto] items-start gap-8">
-<div>
-<div class="sub text-lg font-bold">クライアントの目的</div>
-<ul class="!mt-2 flex flex-col gap-1">
-<li class="!text-xl">高齢者を含む、幅広い利用者に使いやすくしたい</li>
-</ul>
-</div>
-<PurposeScene kind="users" class="w-[13rem] mr-4" />
-</div>
-
-<p class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>アクセシビリティ品質高くなるような実装をする</p>
-
-<!--
-### 3. 多様なユーザーが利用できる状態を目指している場合
-
-- 高齢者を含む、幅広い利用者に使いやすくしたい
-
-→ アクセシビリティ品質高くなるような実装をしよう
 -->
 
 
@@ -837,27 +841,26 @@ layout: section
 
 ---
 
-## 直し方を調べて修正
+## 修正していく
 
-<ul role="list" class="!list-none !p-0 !m-0 flex flex-col gap-8">
-<li class="!ml-0 !pl-0 !text-2xl !leading-snug grid grid-cols-[13rem_auto_1fr] items-baseline gap-6">
-<span class="sub font-bold">シンプルなUI</span>
-<span aria-hidden="true" class="sub">→</span>
-<span class="font-bold"><span class="sr-only">なら、</span>JISの達成基準のテクニックに、<br/>適合となる実装の仕方が書いてある</span>
-</li>
-<li class="!ml-0 !pl-0 !text-2xl !leading-snug grid grid-cols-[13rem_auto_1fr] items-baseline gap-6">
-<span class="sub font-bold">すこしリッチなUI</span>
-<span aria-hidden="true" class="sub">→</span>
-<span class="font-bold"><span class="sr-only">なら、</span><img src="./public/logos/w3c.png" alt="" class="logo logo--plate" />APGなどを参考にする</span>
-</li>
+<p class="!mt-0 !text-xl"><svg aria-hidden="true" viewBox="0 0 24 24" class="inline-block w-[1.2em] h-[1.2em] align-[-0.2em] mr-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 L22 20.5 L2 20.5 Z" /><path d="M12 10 L12 14.5" /><path d="M12 17.5 L12 17.6" /></svg><b>注意</b>　AI に直させるとほぼ正しいが、<strong class="marker">ARIA 属性を過剰に付けよう</strong>とする</p>
+
+<p class="!mt-10 !mb-4 !text-xl">お手本となる実装を知るには、以下がおすすめ</p>
+
+<ul role="list" class="!list-none !p-0 !m-0 flex flex-col gap-6">
+<li class="!ml-0 !pl-0 !text-2xl !leading-snug font-bold"><a href="https://www.w3.org/WAI/ARIA/apg/" class="accent"><img src="./public/logos/w3c.png" alt="" class="logo logo--plate" />ARIA Authoring Practices Guide (APG)</a></li>
+<li class="!ml-0 !pl-0 !text-2xl !leading-snug"><span class="sub !text-xl">React などのモダンな実装で見たい場合は</span><br/><a href="https://masup9.github.io/apg-patterns-examples/ja/" class="accent font-bold">APG Patterns Examples</a></li>
 </ul>
 
 <!--
-### 直し方を調べて修正
+### 修正していく
 
-シンプルなUIの場合は、JISの達成基準のテクニックに適合となる実装の仕方が書いてあります。
+注意として、AI に直させるとほぼほぼ正しいのですが、ARIA 属性を過剰に付けようとするので注意が必要です。
 
-すこしリッチなUIなら、APGなどを参考にすると良いでしょう。
+お手本となる実装を知るには、以下がおすすめです。
+
+- ARIA Authoring Practices Guide (APG)：https://www.w3.org/WAI/ARIA/apg/
+- React などのモダンな実装で見たい場合は、APG Patterns Examples：https://masup9.github.io/apg-patterns-examples/ja/
 -->
 
 
@@ -865,16 +868,22 @@ layout: section
 
 ## 具体的には
 
-<p class="sub !mt-10 !text-xl !font-normal">TODO: 具体例</p>
+<p class="!mt-0 !text-xl !font-normal">例えば、ボタンからパンくずリスト、カルーセルやダイアログなど、<br/>よくウェブで見るコンポーネントがある</p>
 
-<p class="!mt-16 !text-[1.75rem]">また、判断が難しければ<strong class="marker">専門家に相談</strong>する</p>
+<div class="mt-4 grid grid-cols-[auto_1fr] items-end gap-10">
+<figure class="!m-0">
+<img src="/images/apg-patterns.png" alt="APG のパターン一覧。Accordion、Alert、Alert and Message Dialogs、Breadcrumb、Button、Carousel のカードが並んでいる" class="h-[15rem] w-auto rounded border border-[#d6d6d6] dark:border-[#555]" />
+<figcaption class="sub !mt-1 !text-xs">出典：W3C「ARIA Authoring Practices Guide」Patterns</figcaption>
+</figure>
+<p class="!m-0 !mb-8 !text-[1.5rem] !leading-snug">また、判断が難しければ<br/><strong class="marker">専門家に相談</strong>するという手もあります</p>
+</div>
 
 <!--
 ### 具体的には
 
-TODO: 具体例をいれる
+例えば、ボタンからパンくずリスト、カルーセルやダイアログなど、よくウェブで見るコンポーネントがあります。
 
-また、判断が難しければ専門家に相談しましょう
+また、判断が難しければ専門家に相談するという手もあります
 -->
 
 
