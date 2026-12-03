@@ -1,0 +1,4 @@
+# pnpm 11 以降は .npmrc の pnpm 固有設定を読まないため、同じ設定をこちらにも書いている
+# vite.config.ts が vite を直接 import するので、巻き上げないと解決できない
+shamefullyHoist: true
+autoInstallPeers: true

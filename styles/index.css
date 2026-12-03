@@ -1,0 +1,178 @@
+/* デフォルトテーマの詳細度が高く上書きが難しいので一律で上げている
+ * 時間があったらテーマを自作したい
+ */
+#app {
+  color: #333;
+
+  .dark & {
+    color: #eee;
+  }
+
+  .slidev-page {
+    background-image: url("/bottom.png");
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+  }
+
+  .slidev-page:has(.no-bg) {
+    background-image: none;
+  }
+
+  .slidev-layout {
+    padding-top: 4rem;
+  }
+
+  /* 日本語が「エン／ジニア」のように単語の途中で折り返さないよう、文節で改行する（未対応のブラウザでは従来どおり）。
+   * タイトルスライドはオーナーが改行を手で調整しているので対象から外す */
+  .slidev-layout:not(.cover) {
+    word-break: auto-phrase;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: bold;
+    margin-bottom: 1em;
+  }
+
+  h1 {
+    font-size: 3rem;
+    line-height: 1.5;
+  }
+
+  h2,
+  h3 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+
+  p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-block: 0.5rem;
+    line-height: 1.5;
+    opacity: 1;
+  }
+
+  p + p {
+    margin-top: 2rem;
+  }
+
+  ol > li,
+  ul > li {
+    font-size: 1.5rem;
+  }
+
+  .two-cols-header {
+    column-gap: 2rem;
+  }
+
+  .col-right li,
+  .col-left li {
+    font-size: 1.2rem;
+  }
+
+  /* 補足の文字色。白地で 7:1、ダークで 9:1 前後を確保している */
+  .sub {
+    color: #5c5c5c;
+
+    .dark & {
+      color: #b3b3b3;
+    }
+  }
+
+  /* ブランド色は強調ではなく「あなた」の発話など役割の区別にだけ使う */
+  .accent {
+    color: #00767c;
+
+    .dark & {
+      color: #3fd6dc;
+    }
+  }
+
+  /* 強調の意味は <strong> が担うので、マーカーは見た目を添えるだけ。色は章ラベルの下線と同じ #00c4cc を半透明にしている。
+   * 重なった文字とのコントラスト比は、白地 #333 で約 9.0:1、ダーク（#121212）の #eee で約 7.0:1 あり、色を分けなくても 4.5:1 を超える */
+  .marker {
+    padding-inline: 0.1em;
+    background-image: linear-gradient(transparent 55%, rgb(0 196 204 / 0.4) 55%);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  /* 公式ロゴは文字の高さに合わせて行の中に置く。背景が透過で色の濃いロゴはダークモードで沈むので、白地を敷く */
+  .logo {
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    margin-right: 0.35em;
+    vertical-align: -0.2em;
+    object-fit: contain;
+  }
+
+  .dark & .logo--plate {
+    padding: 0.08em;
+    border-radius: 0.15em;
+    background-color: #fff;
+  }
+
+  /* 話題の外にある側を退かせる色。.sub より薄くしつつ、文字として読めるようコントラスト比 4.5:1 を下回らない限界の値にしている
+   * （白地 #767676 で約 4.54:1、ダーク #121212 地の #808080 で約 4.74:1） */
+  .is-faded {
+    color: #767676;
+
+    .dark & {
+      color: #808080;
+    }
+  }
+
+  /* 中抜きの丸は時間の線の上に重なるので、スライドの地色で塗って線を隠す */
+  .timeline-dot {
+    position: absolute;
+    top: 0;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid currentColor;
+    border-radius: 9999px;
+    background-color: #fff;
+    transition: background-color 0.5s, border-color 0.5s;
+
+    .dark & {
+      background-color: #121212;
+    }
+
+    &.is-now {
+      border-color: #00c4cc;
+      background-color: #00c4cc;
+    }
+  }
+
+  /* 章の扉は、ほかのスライドと見分けられるよう地色を反対にする。地色はページ側に塗り、下の帯（background-image）はその上に重ねたまま残す。
+   * 白は #333 地で約 12.6:1 */
+  .slidev-page:has(.chapter-door) {
+    color: #fff;
+    background-color: #333;
+  }
+
+  .chapter-door {
+    h1 {
+      margin-bottom: 0;
+    }
+
+    .sub {
+      color: #ccc;
+    }
+  }
+
+  /* 章番号は #333 地で約 5.9:1 */
+  .chapter-door__number {
+    margin-bottom: 0.5rem;
+    color: #00c4cc;
+    font-size: 2.5rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+}

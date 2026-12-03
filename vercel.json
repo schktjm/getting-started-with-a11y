@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/getting-started-with-a11y/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/getting-started-with-a11y/(.*)", "destination": "/getting-started-with-a11y/index.html" },
+    { "source": "/getting-started-with-a11y", "destination": "/getting-started-with-a11y/index.html" }
+  ],
+  "buildCommand": "pnpm slidev build --base /getting-started-with-a11y/ --out dist/getting-started-with-a11y",
+  "outputDirectory": "dist"
+}
