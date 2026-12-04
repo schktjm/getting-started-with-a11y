@@ -53,7 +53,7 @@ layout: two-cols-header
 - たじまんです (tajiman, schktjm)
 - SmartHR プロダクトデザイン統括本部 Accessibility部 推進ユニット長
 - アクセシビリティスペシャリスト / アクセシビリティエンジニア
-- Metaが出したMuseというAI Agentにドはまりし、全てをキメてもらっています
+- Metaが出したMuseというAI Agentにドはまりし、全てを決めてもらっています
 
 ::right::
 
