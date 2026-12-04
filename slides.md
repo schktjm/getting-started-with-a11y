@@ -58,11 +58,18 @@ layout: two-cols-header
 ::right::
 
 <figure class="!my-0">
-  <img
-    src="./public/profile-circle.png"
-    alt="猫耳のついたストロベリーアイスクリーム"
-    class="!w-[200px] !mx-auto"/>
-  <figcaption class="!text-center">たじまんのインターネット上のすがた</figcaption>
+  <!-- 本人の写真を手前に置き、インターネット上のすがた（アイコン）に少し重ねる -->
+  <div class="relative w-[360px] h-[270px] mx-auto">
+    <img
+      src="./public/profile-circle.png"
+      alt="インターネット上のすがた：猫耳のついたストロベリーアイスクリーム"
+      class="absolute right-0 top-0 !w-[200px]"/>
+    <img
+      src="/images/tajiman-photo.jpg"
+      alt="たじまんの写真"
+      class="absolute left-0 bottom-0 w-[200px] h-[200px] rounded-full object-cover border-4 border-white dark:border-[#121212]"/>
+  </div>
+  <figcaption class="!text-center !mt-3">たじまんと、インターネット上のすがた</figcaption>
 </figure>
 
 <!--
