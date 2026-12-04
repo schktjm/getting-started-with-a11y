@@ -53,8 +53,9 @@ const currentCase = computed(() => {
       次のスライドへ
     </span>
   </button>
-  <!-- 章の扉は地色が濃いグレーなので、ページ番号も白にする -->
-  <div class="absolute bottom-12 right-4 text-sm opacity-70" :class="{ 'text-white': $nav.currentLayout === 'section' }">
+  <!-- 章の扉は地色が濃いグレーなので、ページ番号も白にする。
+       opacity で薄めるとコントラスト比が下がる（白地で約 4.9:1）ので、薄めずに色で指定している（白地 #5c5c5c で約 6.7:1、ダーク #121212 地の #bdbdbd で約 10:1） -->
+  <div class="absolute bottom-12 right-4 text-sm text-[#5c5c5c] dark:text-[#bdbdbd]" :class="{ '!text-white': $nav.currentLayout === 'section' }">
     {{ $nav.currentPage }}
   </div>
   <Transition name="chapter-label">
@@ -108,8 +109,9 @@ const currentCase = computed(() => {
 }
 
 :global(.dark .chapter-label) {
-  --chapter-label-text: #b3b3b3;
-  /* ダークでは本文の 0.4 だと章名のグレーとのコントラスト比が 3.86:1 に落ちるので薄くする（4.96:1） */
+  /* 章名はマーカーの上に載るので、マーカーを重ねた地（約 #0d484a）でも 7:1 を超える明るさにしている（約 7.1:1、マーカーのない所では約 12.9:1） */
+  --chapter-label-text: #d6d6d6;
+  /* ダークでは本文の 0.4 だと章名とのコントラスト比が下がるので、マーカーを薄くしている */
   --chapter-label-marker: rgb(0 196 204 / 0.3);
 }
 

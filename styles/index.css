@@ -119,14 +119,38 @@
     background-color: #fff;
   }
 
-  /* 話題の外にある側を退かせる色。.sub より薄くしつつ、文字として読めるようコントラスト比 4.5:1 を下回らない限界の値にしている
-   * （白地 #767676 で約 4.54:1、ダーク #121212 地の #808080 で約 4.74:1） */
+  /* 話題の外にある側を退かせる色。.sub より薄くしつつ、文字として読めるようコントラスト比 4.5:1 を下回らない値にしている
+   * （白地 #767676 で約 4.54:1）。ダークは地が暗く薄い色が沈んで見えやすいので、#a3a3a3 で約 7.4:1 まで上げている */
   .is-faded {
     color: #767676;
 
     .dark & {
-      color: #808080;
+      color: #a3a3a3;
     }
+  }
+
+  /* コードのテーマ（vitesse-dark）は、記号のグレー #666666 と引用符の半透明が、コードの地 #1b1b1b で 3:1 を下回る。
+   * ダークのときだけ、記号を #a8a8a8（約 7.2:1）に、引用符を文字列と同じ不透明の色（約 6.1:1）にそろえる */
+  .dark & .shiki span[style*="--shiki-dark: #666666"] {
+    color: #a8a8a8 !important;
+  }
+
+  .dark & .shiki span[style*="--shiki-dark: #C98A7D77"] {
+    color: #c98a7d !important;
+  }
+
+  /* ライトのテーマ（vitesse-light）も、コードの地 #f5f5f5 で記号のグレー #999999 が約 2.6:1、属性名と文字列が 3〜4:1 しかない。
+   * 色合いは残したまま暗くして、記号は .sub と同じ #5c5c5c（約 6.1:1）、属性名は約 5.5:1、文字列と引用符は約 5.4:1 にする */
+  html:not(.dark) & .shiki span[style*="--shiki-light: #999999"] {
+    color: #5c5c5c !important;
+  }
+
+  html:not(.dark) & .shiki span[style*="--shiki-light: #B07D48"] {
+    color: #855a2c !important;
+  }
+
+  html:not(.dark) & .shiki span[style*="--shiki-light: #B56959"] {
+    color: #9a4f40 !important;
   }
 
   /* 中抜きの丸は時間の線の上に重なるので、スライドの地色で塗って線を隠す */

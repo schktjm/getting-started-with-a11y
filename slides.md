@@ -52,6 +52,7 @@ layout: two-cols-header
 
 - たじまんです (tajiman, schktjm)
 - SmartHR プロダクトデザイン統括本部 Accessibility部 推進ユニット長
+- アクセシビリティスペシャリスト / アクセシビリティエンジニア
 - Metaが出したMuseというAI Agentにドはまりし、全てをキメてもらっています
 
 ::right::
@@ -70,13 +71,19 @@ layout: two-cols-header
 - 近況
 -->
 
-
 ---
 
 ## 今日のゴール
 
 クライアントから「アクセシビリティ対応してほしい」と言われた時に、<br/>何をすればいいかわかる！
 
+<!--
+医療モデルは、個人の心身機能の低下や疾患など、本人の側にあるとみなす考え方
+
+社会モデルは、個人の特性そのものではなく、物理的・制度的・情報的・意識的なバリア（社会的障壁）とのミスマッチによって生じるとみなす考え方
+
+この登壇では、
+-->
 
 ---
 
@@ -101,57 +108,50 @@ layout: two-cols-header
 </div>
 
 <!--
-「障害」という言葉には、大きく2つの考え方があります。
+医療モデルは、個人の心身機能の低下や疾患など、本人の側にあるとみなす考え方
 
-ひとつは医療モデル。障害は個人の心身の機能にある、という考え方です。車いすの人が階段の前で困っているとき、「歩けないこと」が問題とされて、治療やリハビリで本人が克服するもの、と捉えます。
-
-もうひとつが社会モデル。障害は社会の側にある障壁、バリアによって生まれる、という考え方です。同じ場面でも、問題は「段差があること」で、スロープをつけるなど、社会の側が障壁を取り除くものと捉えます。
+社会モデルは、個人の特性そのものではなく、物理的・制度的・情報的・意識的なバリア（社会的障壁）とのミスマッチによって生じるとみなす考え方
 
 このスライドでは、社会モデルの考え方で「障害」という表現を使います。
-
-医療モデル・社会モデルの説明は PM が一般的な定義で書いた。オーナー確認待ち
 -->
-
 
 ---
 
 ## このスライド内の用語について
 
-<dl class="!m-0 border-b border-[#949494] dark:border-[#8a8a8a]">
-<div class="grid grid-cols-[18rem_1fr] items-baseline py-3 border-t border-[#949494] dark:border-[#8a8a8a]">
-<dt class="text-[1.75rem] font-bold">WCAG・JIS試験</dt>
-<dd class="sub !m-0 text-xl">どちらもアクセシビリティ品質を判定する品質基準。<br />W3Cという団体が作っている国際的な基準のWCAGと、日本産業規格JIS X 8341-3:2016<br/>（JIS は WCAG 2.0 と同じ内容）</dd>
+<dl class="!m-0 !mt-4 border-b border-[#949494] dark:border-[#8a8a8a]">
+<div class="grid grid-cols-[14rem_1fr] items-baseline py-5 border-t border-[#949494] dark:border-[#8a8a8a]">
+<dt class="text-[1.375rem] font-bold">WCAG・JIS試験</dt>
+<dd class="sub !m-0 text-base !leading-relaxed">どちらもアクセシビリティ品質を判定する品質基準。<br />W3Cという団体が作っている国際的な基準のWCAGと、日本産業規格JIS X 8341-3:2016<br/>（JIS は WCAG 2.0 と同じ内容）</dd>
 </div>
-<div class="grid grid-cols-[18rem_1fr] items-baseline py-3 border-t border-[#949494] dark:border-[#8a8a8a]">
-<dt class="text-[1.75rem] font-bold">WAIC</dt>
-<dd class="sub !m-0 text-xl">ウェブアクセシビリティ基盤委員会。<br/>WCAGの日本語訳や、試験の進め方のガイドラインを公開している</dd>
+<div class="grid grid-cols-[14rem_1fr] items-baseline py-5 border-t border-[#949494] dark:border-[#8a8a8a]">
+<dt class="text-[1.375rem] font-bold">WAIC</dt>
+<dd class="sub !m-0 text-base !leading-relaxed">ウェブアクセシビリティ基盤委員会。<br/>WCAGの日本語訳や、試験の進め方のガイドラインを公開している</dd>
 </div>
-<div class="grid grid-cols-[18rem_1fr] items-baseline py-3 border-t border-[#949494] dark:border-[#8a8a8a]">
-<dt class="text-[1.75rem] font-bold">達成基準</dt>
-<dd class="sub !m-0 text-xl">満たすべき具体的な条件。JIS X 8341-3:2016 では61個<br/>（例：画像に代替テキストがある）</dd>
+<div class="grid grid-cols-[14rem_1fr] items-baseline py-5 border-t border-[#949494] dark:border-[#8a8a8a]">
+<dt class="text-[1.375rem] font-bold">達成基準</dt>
+<dd class="sub !m-0 text-base !leading-relaxed">満たすべき具体的な条件。JIS X 8341-3:2016 では61個<br/>（例：画像に代替テキストがある）</dd>
 </div>
 </dl>
 
 <!--
-- WCAG・JIS試験：ウェブページが基準を満たしているかを、1つずつ確かめること。基準には、国際的な WCAG と、日本の JIS X 8341-3:2016 があります。JIS は WCAG 2.0 と同じ内容です。
-- WAIC：ウェブアクセシビリティ基盤委員会です。JIS の解説や、試験の進め方をまとめた「試験実施ガイドライン」を公開しています。
-- 達成基準：満たすべき具体的な条件です。JIS X 8341-3:2016 では61個あります。たとえば「画像に代替テキストがある」などです。
+- WCAG・JIS試験: 国際・日本の規格にそって行うアクセシビリティ試験のこと
 
-WCAG・JIS試験と達成基準の説明は PM がデジタル庁「ウェブアクセシビリティ導入ガイドブック」をもとに、WAIC の説明は waic.jp をもとに書いた。オーナー確認待ち
+
+- WAIC：WCAGの日本語訳をしてくれている団体
+
+- 達成基準：満たすべき具体的な条件、たとえば「画像に代替テキストがある」などです。
 -->
-
 
 ---
 layout: section
 ---
-
 
 # <span class="!text-[2rem]">クライアントから</span><br/>「アクセシビリティも気になります」<br/>と言われたら？
 
 <!--
 目安 2分 / 架空のクライアントとの会話から始め、「何から調べて、どう提案すればいいか」という問いを共有する。
 -->
-
 
 ---
 
@@ -176,7 +176,6 @@ layout: section
 あなた：承知しました。具体的には、どんな対応をイメージされていますか？
 クライアント：そこがまだよく分かっていないんですが、いいかんじにしてください。
 -->
-
 
 ---
 layout: center
@@ -210,7 +209,7 @@ layout: section
 <dd class="!m-0 mt-2 text-[2.25rem] font-bold leading-snug">使える状況の幅を増やすためのもの</dd>
 </div>
 <div>
-<dt class="sub text-xl font-bold">ウェブにおけるアクセシビリティは</dt>
+<dt class="sub text-xl font-bold">ウェブアクセシビリティとは</dt>
 <dd class="!m-0 mt-2 text-[2.25rem] font-bold leading-snug">ウェブサイトを、障害の有無に関係なく<br/>使えるようにすること</dd>
 </div>
 </dl>
@@ -219,7 +218,6 @@ layout: section
 - アクセシビリティっていうのは簡単にいうと使える状況の幅を増やすためのものだよ
 - ウェブに置けるアクセシビリティは、そのウェブサイトを障害の有無に関係なく使えるようにするというやつだよ
 -->
-
 
 ---
 
@@ -263,13 +261,7 @@ layout: section
 
 <!--
 入力欄にラベル（名前）がないと、何を入力する欄なのか分かりません。ラベルや役割が伝わるようにすると、入力しやすくなります。
-
-読み上げは NVDA（日本語）を想定。ラベルがない入力欄は役割の「編集」だけが読まれる。空欄のときは続けて「空白」とも読まれるが、比較しやすいようにスライドでは省いている。
-
-Notion 原文（オーナーが更新予定）：
-ボタンに名前がないと、何ができるボタンなのか分かりません。ボタンの役割や名前が伝わるようにすると、操作しやすくなります。
 -->
-
 
 ---
 layout: section
@@ -278,11 +270,8 @@ layout: section
 # アクセシビリティは何をもって<br/>「対応する」と言えるの？
 
 <!--
-目安 8分 / クライアントの目的を確認し、目的によって取り組み方が変わることを3つの場合に分けて伝える。
-
 さて、アクセシビリティがざっくりわかったので、何といえば「対応する」といえるのか知っていきたいと思います
 -->
-
 
 ---
 
@@ -303,22 +292,12 @@ layout: section
 </div>
 
 <!--
-### まずクライアントの目的を確認してみよう
-
-一口にアクセシビリティといっても、アクセシビリティ対応によって何をしたいかは人によって変わりそう
-
-- 高齢者を含む、幅広い利用者に使いやすくしたい
-- サイトの利用者として、特定の障害がある人を想定している
-- 利用者からの問い合わせを解消したい
-- 法令や社内方針への対応を進めたい
-- 取引先や発注元の要件を満たしたい
-- 自社の取り組みや姿勢を示したい
+アクセシビリティを対応すると一言でも言っても、クライアントが何をしたいかは状況によって異なります。まず、クライアントの目的を確認しましょう。
 -->
-
 
 ---
 
-## 目的によって、取り組み方は変わる
+## アクセシビリティをやりたい様々な目的
 
 <ol role="list" class="!list-none !p-0 !m-0 grid grid-cols-3 gap-6">
 <li v-click class="!m-0 !p-0 !text-base !leading-normal">
@@ -357,13 +336,12 @@ layout: section
 </ol>
 
 <!--
-6つの目的を、3つの場合に分けて見ていく。
+1. 様々なユーザーが利用できる」という状態を目指している場合
 
-### 1. 多様なユーザーが利用できる状態を目指している場合
-### 2. 誰やどんな困り毎へ対応するが、明確な場合
-### 3. 調達要件や社内方針へ対応するための場合
+2. 障害のあるユーザーからの問い合わせが来た場合や、ユーザーに特定の障害がある人を想定している場合
+
+3. 調達要件や、社内方針へ対応するための場合
 -->
-
 
 ---
 case: "1 多様なユーザー"
@@ -381,20 +359,9 @@ case: "1 多様なユーザー"
 <PurposeScene kind="users" class="w-[13rem] mr-4" />
 </div>
 
-<p class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>アクセシビリティ品質高くなるような実装をする</p>
+<p v-click class="!mt-8 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>アクセシビリティ品質が高くなるような実装をしよう</p>
 
 <p v-click class="sub !mt-4 !text-xl">この後の章で紹介します</p>
-
-<!--
-### 1. 多様なユーザーが利用できる状態を目指している場合
-
-- 高齢者を含む、幅広い利用者に使いやすくしたい
-
-→ アクセシビリティ品質高くなるような実装をしよう
-
-（クリック）この後の章で紹介します
--->
-
 
 ---
 case: "2 誰のどんな困り事か明確"
@@ -413,16 +380,8 @@ case: "2 誰のどんな困り事か明確"
 <PurposeScene kind="inquiry" class="w-[13rem] mr-4" />
 </div>
 
-<p class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>ウェブを使う上で障害となるものの種類や、<br/>ウェブを操作する支援技術を知ろう</p>
+<p v-click class="!mt-10 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>ウェブを使う上で障害となるものの種類や、<br/>ウェブを操作する支援技術を知ろう</p>
 
-<!--
-### 2. 誰やどんな困り毎へ対応するが、明確な場合
-
-- サイトの利用者として、特定の障害がある人を想定している
-- 利用者からの問い合わせを解消したい
-
-→ ウェブを使う上で障害となるものの種類や、ウェブを操作する支援技術を知ろう
--->
 
 
 ---
@@ -432,12 +391,7 @@ class: flex flex-col justify-center
 
 <h2 class="sub !text-[1.25rem] !mb-0">大切なこと</h2>
 
-<p class="!mt-4 !text-[2.25rem] !leading-normal font-bold">問い合わせのあった事象を直すだけでなく、<br/><strong class="marker">そういった困り事を抱えるユーザーが</strong><br/><strong class="marker">他の機能も使えるようにする</strong>必要があるということ</p>
-
-<!--
-大切なこととして、問い合わせされた事象を直すだけではなく、そういった特性をもつユーザーが使っていて、他の機能も使えるようにする必要があるということ
--->
-
+<p class="!mt-4 !text-[2.25rem] !leading-normal font-bold">問い合わせのあった機能を直すだけでなく、<br/><strong class="marker">そういった困り事を抱えるユーザーが</strong><br/><strong class="marker">他の機能も使えるようにする</strong>必要があるということ</p>
 
 ---
 case: "2 誰のどんな困り事か明確"
@@ -476,15 +430,23 @@ case: "2 誰のどんな困り事か明確"
 <p v-click class="!mt-10 !mb-0 pt-4 border-t border-[#949494] dark:border-[#8a8a8a] !text-xl">誰にでも起こる一時的な状況も：<span class="!font-normal">イヤホンを忘れた／眼鏡を忘れた／手をけがした</span></p>
 
 <!--
-#### ウェブを見る際にどんな困り毎があるか
+ウェブを使う際どんなことが障害となるでしょうか
 
-簡単にウェブを閲覧する際にどんな困難があるか紹介します
+例えば、目が見えない人はスクリーンリーダーが読み上げないことはわからないため、
+画像に説明がないとなんのがそうかわかりません
 
-どの困り事も、サイトの作りによって生まれます。問い合わせが1件だけでも、同じ特性の人がほかの画面でも困っていないかを、この観点で見直します。
+全盲ではなく、見えづらい人や色の判別がしにくい人もいます
+そんな人は文字が拡大できないサイトや、色が薄いときに困ります
 
-困り事の内容は PM がデジタル庁『ウェブアクセシビリティ導入ガイドブック』p.9〜10 をもとに書いた。オーナー確認待ち
+耳が聞こえない・聞こえづらい人は、字幕がないと音で伝わる情報がわかりません
+
+手を動かしづらい人は、マウスでしか操作できないサイトや、タップでしか操作できないサイトが使いづらいです
+
+また、知的障害や発達障害の人、またはものが覚えづらくなってきた高齢者は、
+文章が長く複雑だと、理解しづらく使いづらいかも
+
+また、誰にでも一時的に、
 -->
-
 
 ---
 case: "2 誰のどんな困り事か明確"
@@ -505,15 +467,14 @@ case: "2 誰のどんな困り事か明確"
 <p v-click class="!mt-3 !mb-0 !text-xl">利用者は自分の支援技術を使ってくる <span class="sub">→</span> サイトは<strong class="marker">支援技術で使える作り</strong>にする</p>
 
 <!--
-#### 障害当事者がどうやってウェブを使っているか
+サイトに読み上げボタンや文字拡大ボタンを付ける必要はありません。
 
 障害のある方でも様々なテクノロジーを駆使しウェブサービスを利用します。そのような技術のことを「支援技術」といいます
 
-サイトに読み上げボタンや文字拡大ボタンを付ける必要はありません。利用者は自分の端末の機能を使っています。スクリーンリーダーと画面拡大は、後半で実際に触ってみる方法を紹介します。
+〜
 
-支援技術の例は PM がデジタル庁ガイドブック p.9・p.10・p.34 をもとに書いた。オーナー確認待ち
+これらの支援技術で使える作りにすることが、ウェブアクセシビリティ品質が高い状態、アクセシビリティ対応している状態になります
 -->
-
 
 ---
 case: "3 調達要件や社内方針"
@@ -533,22 +494,19 @@ case: "3 調達要件や社内方針"
 <PurposeScene kind="requirements" class="w-[13rem] mr-4" />
 </div>
 
+<div v-click>
 <p class="!mt-8 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>要件や方針を詳しくヒアリングする</p>
 <ul class="!mt-2 flex flex-col gap-1">
 <li class="!text-xl">アクセシビリティ試験をするのか？</li>
 <li class="!text-xl">独自の達成基準があるのか？</li>
 </ul>
+</div>
 
 <!--
-### 3. 調達要件や社内方針へ対応するための場合
+アクセシビリティ試験を実施する必要がある？
 
-- 法令や社内方針への対応を進めたい
-- 取引先や発注元の要件を満たしたい
-- 自社の取り組みや姿勢を示したい
-
-→ 要件や方針を詳しくヒアリングしよう、アクセシビリティ試験をするのか？同時の達成基準があるのか
+社内で運用している、独自の達成基準があるのか
 -->
-
 
 ---
 case: "3 調達要件や社内方針"
@@ -556,15 +514,10 @@ case: "3 調達要件や社内方針"
 
 <h2 class="!text-[2rem]">もし、アクセシビリティ試験をするとなった場合は</h2>
 
-<p class="!mt-12 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>達成方針や公開範囲をすり合わせる</p>
+<p v-click class="!mt-12 !text-[2rem] !leading-snug"><span aria-hidden="true" class="sub !font-normal">→ </span>達成方針や公開範囲をすり合わせる</p>
 
-<p class="!mt-14 !text-[1.75rem] !leading-normal">試験をするだけでは完了ではなく、<br/><strong class="marker">アクセシビリティ品質を高くすること</strong>が大事</p>
+<p v-click class="!mt-14 !text-[1.75rem] !leading-normal">試験をするだけでは完了ではなく、<br/><strong class="marker">アクセシビリティ品質を高くすること</strong>が大事</p>
 
-<!--
-→ アクセシビリティ試験をする場合は、達成方針や公開範囲をすり合わせしよう
-
-試験をするだけでは完了ではなく、アクセシビリティ品質を高くすることが大事です
--->
 
 
 ---
@@ -573,7 +526,7 @@ layout: center
 
 <p class="!text-[2.25rem] !leading-snug text-center">クライアントの目的によって、<br/>確認するべきことは変わる</p>
 
-<p class="sub !mt-10 !text-xl !leading-relaxed text-center">品質を確認したり、結果を示したりする方法の一つに、<br/>アクセシビリティ試験がある</p>
+<p class="sub !mt-10 !text-xl !leading-relaxed text-center">ユーザー理解をして、機能の改善をしたり、<br>品質を確認して、アクセシビリティ試験をしたり</p>
 
 <div v-click class="mt-12 flex items-center justify-center gap-3">
 <IdeaBulb class="w-[2.75rem]" />
@@ -588,7 +541,6 @@ layout: center
 
 では、試験をすることになったら、何から始めればよいのでしょうか？
 -->
-
 
 ---
 layout: section
@@ -614,10 +566,11 @@ layout: section
 <div class="mt-10 text-[3.5rem] font-bold leading-tight">JIS X 8341-3:2016</div>
 <div class="mt-2 text-2xl">ウェブコンテンツのアクセシビリティに関する基準</div>
 
-<!--
-- アクセシビリティ品質が高いと証明する1つの手段として、日本産業規格の「JIS X 8341-3:2016」という基準を満たすという方法があります。ウェブコンテンツのアクセシビリティに関する基準が定められています。
--->
+<p class="sub !mt-12 !mb-0 !text-base !font-normal">私たちは、これを JIS試験 と呼んでいます</p>
 
+<!--
+アクセシビリティ試験
+-->
 
 ---
 
@@ -625,19 +578,19 @@ layout: section
 
 <p class="!mt-0">具体的な条件が「達成基準」として定められ、<br/>それぞれに A・AA・AAA のレベルがある</p>
 
-<div class="mt-6 flex items-end gap-10">
-<ol role="list" class="!list-none !p-0 !m-0 flex items-end gap-2 border-b-2 border-[#333] dark:border-[#eee]">
-<li class="!ml-0 !pl-0 !text-[2rem] !leading-none w-28 h-20 grid place-items-center font-bold bg-[#e0f7f8] text-[#00565a] dark:bg-[#123b3d] dark:text-[#e6fbfc]">A</li>
-<li class="!ml-0 !pl-0 !text-[2rem] !leading-none w-28 h-32 grid place-items-center font-bold bg-[#8fe3e6] text-[#00434a] dark:bg-[#1f6a6e] dark:text-white">AA</li>
-<li class="!ml-0 !pl-0 !text-[2rem] !leading-none w-28 h-44 grid place-items-center font-bold bg-[#00767c] text-white dark:bg-[#3fd6dc] dark:text-[#0b1f20]">AAA</li>
+<div class="mt-6 flex items-center gap-12">
+<!-- 読み上げは A→AA→AAA の順にしたいので、ソースは A から書き、見た目だけ flex-col-reverse で A を土台（一番下・一番広い）にする -->
+<ol role="list" class="!list-none !p-0 !m-0 flex flex-col-reverse items-center gap-1.5 w-[24rem] shrink-0">
+<li class="!ml-0 !pl-0 w-[24rem] h-14 grid place-items-center !text-[1.75rem] font-bold bg-[#00767c] text-white dark:bg-[#3fd6dc] dark:text-[#0b1f20]">A</li>
+<li class="!ml-0 !pl-0 w-[16.5rem] h-14 grid place-items-center !text-[1.75rem] font-bold bg-[#8fe3e6] text-[#00434a] dark:bg-[#1f6a6e] dark:text-white">AA</li>
+<li class="!ml-0 !pl-0 w-[9rem] h-14 grid place-items-center !text-[1.75rem] font-bold bg-[#e0f7f8] text-[#00565a] dark:bg-[#123b3d] dark:text-[#e6fbfc]">AAA</li>
 </ol>
-<p class="!m-0 !text-xl !leading-relaxed">満たすべき基準が増える<br/>一般的に、対応の難易度も上がる</p>
+<p class="!m-0 !text-xl !leading-relaxed">レベルが低いほど、満たしていないと<br/><strong class="marker">使えない人が出る致命的な問題</strong>になる<br/><br/>レベルが上がるほど効果は局所的になり、<br/>準拠の難易度も上がる</p>
 </div>
 
 <!--
-- JISには、ウェブアクセシビリティを確保するための具体的な条件が「達成基準」として定められています。それぞれの達成基準には、A・AA・AAAのレベルが割り当てられています。AからAA、AAAへと、満たすべき基準が増え、一般的に対応の難易度も上がります。
+- JISには、ウェブアクセシビリティを確保するための具体的な条件が「達成基準」として定められています。それぞれの達成基準には、A・AA・AAAのレベルが割り当てられています。A は満たさないと使えない人が出る、もっとも致命的な問題です。AA は多くの人の使いにくさを減らすもので、一般的な目標になります。AAA に近づくほど、効果は特定の人や場面に限られた局所的なものになり、対応の難易度は上がります。
 -->
-
 
 ---
 
@@ -704,7 +657,7 @@ Notion 原文（オーナーが更新予定）：
 
 ---
 
-## 試験の前に準備することは？
+## 試験を始める前に準備すること
 
 <ul role="list" class="!list-none !p-0 !m-0 flex flex-col gap-4">
 <li class="!ml-0 !pl-0 flex items-start gap-4"><PrepIcon kind="scope" class="w-[3rem] mt-1" /><div><div class="font-bold !text-[1.375rem] !leading-snug">対象範囲と目標レベルを決める</div><div class="sub !text-base !leading-snug mt-1">サイトのどの範囲を、A・AA・AAA のどのレベルまで満たすか</div></div></li>
@@ -720,7 +673,7 @@ Notion 原文（オーナーが更新予定）：
 <img src="/images/book-a11y-textbook-cover.jpg" alt="" class="absolute right-14 bottom-14 w-[5.5rem] shadow-none" />
 
 <!--
-### スライド2：試験の前に準備することは？
+試験を始める前に準備すること
 
 - **対象範囲と目標レベル**
 - **試験するページの選び方**
@@ -735,7 +688,6 @@ Notion 原文（オーナーが更新予定）：
 - ページの選び方：2.2 a)〜d)。全ページは「総ページ数が多くとも100ページ程度まで」。100ページを超える場合は代表ページ＋ランダムを推奨し、合計「40～50ページ程度」が目安
 - 試験環境：3.1.2 b)「想定するウェブブラウザ、支援技術などの使用環境（試験環境）を決定する」
 -->
-
 
 ---
 
@@ -755,17 +707,6 @@ Notion 原文（オーナーが更新予定）：
 <p class="!mt-1 !text-xl !leading-relaxed">達成基準はかなり難解な日本語で書かれている。<br/>初めて行う際は、<strong class="marker">複数人で読み合わせをしたり、詳しい人に聞いたりする</strong>のがおすすめ</p>
 </div>
 
-<!--
-### スライド3：対象ページを目標レベルまで試験をしていく
-
-あとは「スーパーテストタイム」
-
-対象ページを、決めた目標レベルの達成基準の試験をしていきます。
-
-ちなみに、達成基準はかなり難解な日本語で書かれています。
-
-一番最初に行う際は、複数人で読み合わせをしたり、詳しい人に聞けるとおすすめです
--->
 
 
 ---
@@ -779,13 +720,6 @@ Notion 原文（オーナーが更新予定）：
 
 <p class="sub !mt-14 !text-xl"><span aria-hidden="true">→ </span>次の章「見つかった問題をどう直す？」へ</p>
 
-<!--
-### スライド4：不適合が見つかったら？
-
-試験して終わりではなく、問題を修正し、再確認する。
-
-→ 次の章「不適合になったものをどう直す？」へ
--->
 
 
 ---
@@ -809,11 +743,6 @@ layout: section
 
 <p class="!mt-14 !text-xl !leading-relaxed">とはいえ、ちゃんとしたHTMLってなに？<br/>試験で不適合としたときに、どう直していけばよいかを紹介</p>
 
-<!--
-一言で片付けると「HTMLをちゃんとかけばアクセシブル」です。
-
-とはいえ、ちゃんとしたHTMLってなに？となると思うので、試験で不適合としたときにどう直していけばよいか紹介していきます。
--->
 
 
 ---
@@ -832,11 +761,6 @@ layout: section
 <ResultSheetScene class="w-[11rem] mr-8" />
 </div>
 
-<!--
-### なにが問題か？を知る
-
-まず不適合になった達成基準と、対象箇所・判断理由を確認する。
--->
 
 
 ---
@@ -852,16 +776,6 @@ layout: section
 <li class="!ml-0 !pl-0 !text-2xl !leading-snug"><span class="sub !text-xl">React などのモダンな実装で見たい場合は</span><br/><a href="https://masup9.github.io/apg-patterns-examples/ja/" class="accent font-bold">APG Patterns Examples</a></li>
 </ul>
 
-<!--
-### 修正していく
-
-注意として、AI に直させるとほぼほぼ正しいのですが、ARIA 属性を過剰に付けようとするので注意が必要です。
-
-お手本となる実装を知るには、以下がおすすめです。
-
-- ARIA Authoring Practices Guide (APG)：https://www.w3.org/WAI/ARIA/apg/
-- React などのモダンな実装で見たい場合は、APG Patterns Examples：https://masup9.github.io/apg-patterns-examples/ja/
--->
 
 
 ---
@@ -878,13 +792,6 @@ layout: section
 <p class="!m-0 !mb-8 !text-[1.5rem] !leading-snug">また、判断が難しければ<br/><strong class="marker">専門家に相談</strong>するという手もあります</p>
 </div>
 
-<!--
-### 具体的には
-
-例えば、ボタンからパンくずリスト、カルーセルやダイアログなど、よくウェブで見るコンポーネントがあります。
-
-また、判断が難しければ専門家に相談するという手もあります
--->
 
 
 ---
@@ -924,11 +831,6 @@ clicks: 1
 
 <p class="!mt-14 !text-xl !leading-relaxed">普段から高いアクセシビリティ品質を保つことで、<br/>ユーザーからの信頼や、次の仕事の獲得につながる可能性もある</p>
 
-<!--
-これまではアクセシビリティ試験を下うえで問題点を解消する方法を紹介してきました。
-
-ここからは試験をしなくとも、普段の開発からアクセシビリティ品質を高く保つ方法を紹介します。普段から高いアクセシビリティ品質を保つことで、ユーザーからの信頼や、次の仕事獲得へ繋げる事もできるかもしれません
--->
 
 
 ---
@@ -940,17 +842,14 @@ case: "身近なものから試してみる"
 <div class="mt-8 flex items-center gap-12">
 <KeyboardTabScene class="w-[24rem] shrink-0" />
 <ul role="list" class="!list-none !p-0 !m-0 flex flex-col gap-8">
-<li class="!m-0 !p-0 !text-[1.5rem] !leading-normal font-bold">自分の作っているサイトのUJは、<br/>キーボードだけで完結できますか？</li>
+<li class="!m-0 !p-0 !text-[1.5rem] !leading-normal font-bold">自分の作っているサイトのユーザーストーリーは、<br/>キーボードだけで完結できますか？</li>
 <li class="!m-0 !p-0 !text-[1.5rem] !leading-normal font-bold">スマホサイトでもキーボードを使う<br/>ユーザーを想定できていますか？</li>
 </ul>
 </div>
 
 <!--
-### 身近なものから試してみる
-
-- キーボードだけでつかってみよう
+もし、キーボードのみを使えなかったらそれは、改善チャンスです
 -->
-
 
 ---
 case: "身近なものから試してみる"
@@ -960,13 +859,13 @@ case: "身近なものから試してみる"
 
 <ul role="list" class="!list-none !p-0 !m-0 !mt-4 grid grid-cols-2 gap-12">
 <li class="!ml-0 !pl-0 !text-xl !leading-snug font-bold"><DevToolsScene kind="name" class="w-full max-w-[19rem]" /><div class="mt-4">アクセシブルネームがついているか確認する</div></li>
-<li class="!ml-0 !pl-0 !text-xl !leading-snug font-bold"><DevToolsScene kind="tree" class="w-full max-w-[19rem]" /><div class="mt-4">Accessibility Tree を見てみる</div></li>
+<li class="!ml-0 !pl-0 !text-xl !leading-snug font-bold"><DevToolsScene kind="tab" class="w-full max-w-[19rem]" /><div class="mt-4">Accessibility タブを見てみる</div></li>
 </ul>
 
 <!--
 - ブラウザの DevTools を開いて見てみよう
   - アクセシブルネームがついているか確認する
-  - Accessibility Tree をみてみる
+  - Accessibility タブを見てみる
 
 挿絵は実際の DevTools の画面写しではなく、パネルの構造を線画で簡略に描いたもの（スクリーンショットは使っていない）。
 -->
@@ -1049,37 +948,24 @@ case: "身近なものから試してみる"
 ## Accessibility タブでも確認できます
 
 <div class="mt-4 flex items-start gap-8">
-<img src="/images/devtools-accessibility-tab.png" alt="Elements パネルの Accessibility タブ。Computed properties の Name: メールアドレス、Role: textbox などの部分が「要素の情報」として赤枠で囲まれている" class="h-[18rem] w-auto shrink-0 border border-[#949494] dark:border-[#8a8a8a] rounded" />
+<img src="/images/devtools-accessibility-tab-value.png" alt="Elements パネルの Accessibility タブ。Computed properties の Name: &quot;メールアドレス&quot;、Value: &quot;hogehoge&quot;、Role: textbox に色のマーカーが引かれている" class="h-[19rem] w-auto shrink-0 rounded" />
 <div>
 <dl class="!m-0 mt-5 grid grid-cols-[auto_1fr] gap-x-5 gap-y-2 items-baseline">
 <dt class="!m-0 font-bold font-mono text-base">Name</dt>
 <dd class="!m-0 text-base leading-snug">アクセシブルネーム（要素についた名前）</dd>
 <dt class="!m-0 font-bold font-mono text-base">-> From label</dt>
 <dd class="!m-0 text-base leading-snug">名前の付き方。<br/>ここでは <code>&lt;label&gt;</code> の for 属性で紐づいていることがわかる</dd>
+<dt class="!m-0 font-bold font-mono text-base">Value</dt>
+<dd class="!m-0 text-base leading-snug">入力されている値。<br/>ここでは hogehoge と入力している</dd>
 <dt class="!m-0 font-bold font-mono text-base">Role</dt>
-<dd class="!m-0 text-base leading-snug">役割。textbox は入力欄。button, headingなどがある</dd>
-<dt class="!m-0 font-bold font-mono text-base">Focusable</dt>
-<dd class="!m-0 text-base leading-snug">キーボードでフォーカスできるか</dd>
-<dt class="!m-0 font-bold font-mono text-base">Required</dt>
-<dd class="!m-0 text-base leading-snug">入力が必須か</dd>
-<dt class="!m-0 font-bold font-mono text-base">Read-only</dt>
-<dd class="!m-0 text-base leading-snug">読み取り専用か</dd>
+<dd class="!m-0 text-base leading-snug">その要素の役割。textbox は入力欄。button, headingなどがある</dd>
 </dl>
 </div>
 </div>
 
 <!--
-Accessibility タブでも、アクセシブルネームを確認できます。
-- Name はアクセシブルネーム。スクリーンリーダーが読み上げる名前です。
-- Name の下には、その名前がどこから付いたかが並びます。ここでは From label とあるので、<label> の for 属性で紐づいていることが分かります。
-- Role は役割です。textbox は入力欄のことで、NVDA で「編集」と読み上げられるのはここから来ています。
-- Focusable はキーボードでフォーカスできるか、Required は入力が必須か、Read-only は読み取り専用かを表します。
-
-項目の解説はオーナーの指示で PM が書いた（Name・From label・Role・Read-only を例示されたもの）。
-
-スクリーンショットは 40 枚目の label が紐づいている input を、Elements パネル右側の Accessibility タブで見たもの（オーナー撮影。赤枠と①もオーナーが付けたもの）。初心者には Accessibility Tree は分かりにくいので、Accessibility タブで見る形に変えた（オーナー判断）。
+スクリーンショットは 40 枚目の label が紐づいている input に hogehoge と入力し、Elements パネル右側の Accessibility タブで見たもの
 -->
-
 
 ---
 case: "身近なものから試してみる"
@@ -1092,11 +978,6 @@ case: "身近なものから試してみる"
 <li class="!ml-0 !pl-0 !text-xl !leading-snug font-bold"><AssistiveScene kind="lowvision" class="w-full max-w-[19rem]" /><div class="mt-4">ロービジョンユーザー向けの支援技術</div></li>
 </ul>
 
-<!--
-- 支援技術を使ってみよう
-  - スクリーンリーダーを使って見よう
-  - ロービジョンユーザー向けの支援技術を使おう
--->
 
 
 ---
@@ -1122,14 +1003,6 @@ case: "身近なものから試してみる"
 
 <p class="!mt-8 !text-xl">身近な端末で、自分が制作・運用しているページを操作してみましょう</p>
 
-<!--
-- スクリーンリーダーを使って見よう
-  - 無料で使えるスクリーンリーダーには、次のようなものがあります。
-    - **Windows**：NVDA、ナレーター
-    - **Mac・iPhone**：VoiceOver
-    - **Android**：TalkBack
-  - 身近な端末で、自分が制作・運用しているページを操作してみましょう。
--->
 
 
 ---
@@ -1142,12 +1015,6 @@ case: "身近なものから試してみる"
 
 <p class="!mt-12 !text-xl !leading-relaxed">axe は、オープンライセンスのアクセシビリティチェックAPI。<br/>CIにも組み込める</p>
 
-<!--
-### 機械的にチェックするには？
-
-- ブラウザ拡張機能の **axe DevTools** を使うと、ページ内のアクセシビリティに関する問題をチェックできます。指摘された箇所と内容を確認し、修正の手がかりにできます。
-  - axe というのはオープンライセンスのアクセシビリティチェックAPIで、CIにも組み込むことができます
--->
 
 
 ---
@@ -1186,9 +1053,6 @@ layout: center
 
 <p class="!text-[2rem] !leading-snug text-center">クライアントに、<br/>アクセシビリティ対応をしたいと言われた時に<br/>なにをすればいいかわかりましたか？</p>
 
-<!--
-- クライアントに、アクセシビリティ対応をしたいと言われた時になにをすればいいかわかりましたか？
--->
 
 
 ---
@@ -1201,22 +1065,19 @@ layout: center
 
 <ul role="list" class="!list-none !p-0 !m-0 flex flex-col gap-2">
 <li class="!ml-0 !pl-0 !text-xl !leading-relaxed flex items-start gap-4"><b class="shrink-0 w-[7.5rem] mt-0.5 rounded-full py-0.5 text-center !text-base bg-[#ebebeb] text-[#333] dark:bg-[#3a3a3a] dark:text-[#eee]">クライアント<span class="sr-only">：</span></b><span>今回のリニューアル、アクセシビリティにも対応したいと思っています。</span></li>
-<li class="!ml-0 !pl-0 !text-xl !leading-relaxed flex items-start gap-4"><b class="shrink-0 w-[7.5rem] mt-0.5 rounded-full py-0.5 text-center !text-base bg-[#00767c] text-white dark:bg-[#3fd6dc] dark:text-[#0b1f20]">あなた<span class="sr-only">：</span></b><span>承知しました。何かきっかけがあったんですか？</span></li>
-<li class="!ml-0 !pl-0 !text-xl !leading-relaxed flex items-start gap-4"><b class="shrink-0 w-[7.5rem] mt-0.5 rounded-full py-0.5 text-center !text-base bg-[#ebebeb] text-[#333] dark:bg-[#3a3a3a] dark:text-[#eee]">クライアント<span class="sr-only">：</span></b><span>障害者差別解消法のことを知って、うちのサイトも対応したほうがいいのでは、という話になりまして。</span></li>
-<li class="!ml-0 !pl-0 !text-xl !leading-relaxed flex items-start gap-4"><b class="shrink-0 w-[7.5rem] mt-0.5 rounded-full py-0.5 text-center !text-base bg-[#00767c] text-white dark:bg-[#3fd6dc] dark:text-[#0b1f20]">あなた<span class="sr-only">：</span></b><div><strong class="!font-bold">まず、対応したい目的や、気になっていることを教えてください。</strong><ul class="!mt-2 !mb-0 flex flex-col gap-1"><li class="!text-xl !leading-relaxed">何かしらの方針や、要件がありますか？</li><li class="!text-xl !leading-relaxed">アクセシビリティが必要な利用者がはっきりしていますか？</li></ul></div></li>
+<li class="!ml-0 !pl-0 !text-xl !leading-relaxed flex items-start gap-4"><b class="shrink-0 w-[7.5rem] mt-0.5 rounded-full py-0.5 text-center !text-base bg-[#00767c] text-white dark:bg-[#3fd6dc] dark:text-[#0b1f20]">あなた<span class="sr-only">：</span></b><div><strong class="!font-bold">承知しました。まず、対応したい目的や、気になっていることを教えてください。</strong><ul class="!mt-2 !mb-0 flex flex-col gap-1"><li class="!text-xl !leading-relaxed">何かしらの方針や、要件がありますか？</li><li class="!text-xl !leading-relaxed">アクセシビリティが必要な利用者がはっきりしていますか？</li></ul></div></li>
 </ul>
 
 </v-clicks>
 
-<!--
-- 場面： 企業サイトのリニューアルについて、制作会社とクライアントが打ち合わせをしている。
-- クライアント：今回のリニューアル、アクセシビリティにも対応したいと思っています。
-- あなた：承知しました。何かきっかけがあったんですか？
-- クライアント：障害者差別解消法のことを知って、うちのサイトも対応したほうがいいのでは、という話になりまして。
-- あなた： まず、対応したい目的や、気になっていることを教えてください。
-  - 何かしらの方針や、要件がありますか？
-  - アクセシビリティが必要な利用者がはっきりしていますか？
--->
+
+
+---
+layout: center
+---
+
+<p class="!text-[2.5rem] !leading-snug text-center font-bold">明日からあなたも、<br/>アクセシビリティやっていきましょう <span aria-hidden="true">💪</span></p>
+
 
 
 ---
@@ -1227,3 +1088,7 @@ layout: end
 
 [@schktjm](https://x.com/schktjm) <br/>
 [株式会社SmartHR 採用サイト](https://recruit.smarthr.co.jp/)
+
+<!--
+ご視聴ありがとうございました
+-->
