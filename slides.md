@@ -43,6 +43,20 @@ SmartHR アクセシビリティエンジニア/アクセシビリティスペ�
 
 
 ---
+layout: center
+---
+
+<ul role="list" class="!list-none !p-0 !m-0 flex items-end justify-center gap-20">
+<li class="!ml-0 !pl-0 flex flex-col items-center"><PhotoShareScene kind="camera" class="w-[13rem]" /><div class="mt-4 !text-[2rem] font-bold">写真撮影 OK</div></li>
+<li class="!ml-0 !pl-0 flex flex-col items-center"><PhotoShareScene kind="sns" class="w-[13rem]" /><div class="mt-4 !text-[2rem] font-bold">SNS 投稿 OK</div></li>
+</ul>
+
+<!--
+写真撮影、SNS への投稿は OK です。
+-->
+
+
+---
 layout: two-cols-header
 ---
 
