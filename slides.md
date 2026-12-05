@@ -19,24 +19,26 @@ seoMeta:
   ogTitle: 明日から始めるアクセシビリティ
   ogDescription: MTDDC 2026 登壇スライド
   ogUrl: https://slides.schktjm.com/getting-started-with-a11y/
+  ogImage: https://slides.schktjm.com/getting-started-with-a11y/og-image.png
   twitterCard: summary_large_image
   twitterSite: schktjm
+  twitterImage: https://slides.schktjm.com/getting-started-with-a11y/og-image.png
 ---
 
 
-# 明日から始めるアクセシビリティ
-
-<p class="!text-[1.75rem] !-mt-6 !mb-10 whitespace-nowrap">
+<!-- タイトルとサブタイトルの塊は、下の帯を除いた範囲の上下中央に置く。登壇者の情報はその下にまとめて寄せる -->
+<div class="absolute inset-x-0 top-0 bottom-[2.5rem] flex flex-col items-center justify-center">
+<h1 class="!mb-0">明日から始めるアクセシビリティ</h1>
+<p class="!text-[1.75rem] !mt-2 !mb-0 whitespace-nowrap">
 〜クライアントに「いいかんじにしてください」と言われたら？〜
 </p>
+</div>
 
-SmartHR アクセシビリティエンジニア/アクセシビリティスペシャリスト
-
-たじまん
-
-<p class="!text-lg !font-normal">
-@MTDDC Meetup TOKYO 2026/12/05
-</p>
+<div class="absolute inset-x-0 bottom-[4.5rem] flex flex-col items-center">
+<p class="!my-0">SmartHR アクセシビリティエンジニア/アクセシビリティスペシャリスト</p>
+<p class="!mt-1 !mb-0">たじまん</p>
+<p class="!mt-1 !mb-0 !text-lg !font-normal">@MTDDC Meetup TOKYO 2026/12/05</p>
+</div>
 
 
 
